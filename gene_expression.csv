@@ -1,0 +1,5 @@
+﻿Treatment,CAT,SOD,APX,GPX,HSP70
+Control,20,25,18,15,10
+Drought,35,40,30,28,20
+Salinity,45,50,42,38,45
+CombinedStress,55,65,58,50,70
